@@ -6,7 +6,7 @@ function goToPage() {
     );
 
     if (selectedRole.value === "customer") {
-        window.location.href = "Home.html";
+        window.location.href = "home.html";
     }
 
     else if (selectedRole.value === "admin") {
