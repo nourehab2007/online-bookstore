@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Your Role</title>
+    <link rel="stylesheet" href="role.css">
+</head>
+
+<body>
+
+    <h1 class="welcome">Welcome to<br>Our Bookstore</h1>
+
+    <h2 class="role_q">How would you like to enter?</h2>
+
+    <form class="role_form">
+        <input type="radio" id="customer"
+               name="role" value="customer">
+
+        <label for="customer">Customer</label>
+
+        <br><br>
+        <input type="radio" id="admin"
+               name="role" value="admin">
+
+        <label for="admin">Admin</label>
+
+        <br>
+        <button type="button" onclick="goToPage()" class="role_button">
+            Continue
+        </button>
+    </form>
+
+    <script src="role.js"></script>
+
+</body>
+</html>

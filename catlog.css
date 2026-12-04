@@ -1,0 +1,121 @@
+@font-face {
+    font-family: 'HarryP';
+    src: url('./fonts/HARRYP__.TTF') format('truetype');
+}
+nav{
+     background-color: rgb(76, 40, 1);
+ 
+    border-top-right-radius: 10px;
+    border-top-left-radius: 10px;
+     padding: 10px;
+     display: flex;
+     justify-content: space-evenly;
+     align-items: center;
+}
+a{
+      color: antiquewhite;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 20px;
+    text-decoration: none;
+}
+.carttt{
+    border: #000000 solid 1px;
+    border-radius: 100px;
+   background-color: #2b1600;
+    padding: 10px;
+    width: 30px;
+height: 30px;
+    text-align: center;
+}
+nav input{
+        
+       color: #d2d1cf;
+    border: 1px solid rgb(38, 22, 0);
+    border-radius: 100px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    background-color: #311a00;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: large;
+    cursor: pointer;
+}
+svg{
+    cursor: pointer;
+}
+
+
+html{
+background-color: #ffedd5;
+}
+.book-entry {
+    display: flex;
+    align-items: flex-start;
+    gap: 50px;
+
+    padding: 60px;
+    border-bottom: 2px solid #c9ad82;
+}
+
+.book-entry img {
+    width: 240px;
+    height: 360px;
+    object-fit: cover;
+}
+
+.book-info p {
+    font-size: 23px;
+}
+.book-entry img {
+    transition: transform 0.6s ease-in-out,
+                box-shadow 0.6s ease-in-out;
+}
+
+.book-entry img:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 0 20px rgba(128, 0, 32, 0.5);
+}
+.book-info{
+    color: rgb(58, 33, 0);
+}
+.book-info h2{
+    color: #3C1518 ;
+    font-size: 40px;
+    font-family: 'HarryP', serif;
+
+}
+.author{
+    text-decoration: underline;
+}
+
+.book-info h2:hover{
+    text-shadow: 3px 3px 6px #c9ad82;
+}
+
+.logout_button{
+    background-color: #483000;
+    color: #fff8ee;
+    padding: 9px 20px;
+    border: 2px solid #fffbea;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.logout_button:hover {
+    background-color: #fff8ee;
+    color: #fff8ee;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+input{
+    cursor: pointer;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    color: #2b1600;
+    background-color: rgba(0, 79, 0, 0.515);
+    border: greenyellow solid 1px;
+    padding: 10px;
+    border-radius: 30px;
+}

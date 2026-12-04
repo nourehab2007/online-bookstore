@@ -1,0 +1,80 @@
+@font-face {
+    font-family: 'HarryP';
+    src: url('./fonts/HARRYP__.TTF') format('truetype');
+}
+
+body{
+background-image:url("bg.jpg");
+background-size: cover;
+background-position:center;
+background-repeat:no-repeat;
+min-height:100vh;
+}
+
+.welcome{
+text-align: center;
+width: 100%;
+color: #edd9b4 ;
+font-family: 'HarryP', serif;
+font-size: 60px;
+margin-top: 12PX;
+text-shadow: 3px 3px 6px #c9ad82;
+}
+.welcome:hover{
+color:#69421f;
+}
+
+.role_q{
+    text-align: center;
+width: 100%;
+color: #ffecce ;
+font-family: 'HarryP', serif;
+font-size: 50px;
+margin-top: 12PX;
+text-shadow: 3px 3px 6px #c9ad82;
+}
+
+.role_form{
+    color: #3c2a15 ;
+font-family: 'HarryP', serif;
+    text-align: center;
+    width: 100%;
+    font-size: 50px;
+margin-top: 12PX;
+display: block;
+background-color: #c9ad82;
+    width: 350px;
+    padding: 25px;
+    border-radius: 15px;
+    margin: auto;
+
+    border: 3px solid #3c2a15;
+box-shadow:
+    0 0 0 5px #c9ad83,
+    0 0 0 7px #3c2a15,
+    0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+input[type="radio"] {
+    width: 25px;
+    height: 25px;
+    accent-color: #3c2a15;
+}
+.role_button {
+    background-color:  #3c2a15;
+    color: #fff8ee;
+    border: 2px solid  #3c2a15;
+    padding: 10px 28px;
+    border-radius: 25px;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.role_button:hover {
+    background-color: #fff8ee;
+    color: #652d3c;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 12px rgba(0,0,0,0.2);
+}

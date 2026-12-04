@@ -1,0 +1,92 @@
+<html>
+    <head>
+        <title>bookstore</title>
+        <link rel="stylesheet" href="cheakout.css">
+    </head>
+    <body>
+        <nav>
+            <a href="home.html">home</a>
+            <a href="Catalog.html">books</a>
+            <a href="shopping cart.html" class="carttt">&#128722;&#xFE0E;</a>
+            <input type="search" placeholder="search for books">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+  <path d="M4 6h16M7 12h10M10 18h4"/>
+</svg>
+<a href="index.html" class="logout_button">Log out</a>
+        </nav>
+        <header>
+   <a href="home.html">
+         <input type="button" value=" &#8592; Continue shopping">
+         </a>
+            <div class="head">
+       <p class="header"><b>checkout</b></p>
+<p>complete your order</p>
+        </div>
+        
+    </header>
+    <section class="section">
+        <div>
+<form>
+        <h1 class="headdd">costumer  information</h1>
+        <label for="name">full name</label>
+        <input id="name" type="text" placeholder="&#128101;&#xFE0E;" required>
+        <label for="email">email address</label>
+        <input id="email" type="email" placeholder="&#9993;&#xFE0E;" required>
+        <label for="phone">phone number</label>
+        <input id="phone" type="number" placeholder="&#9742;&#xFE0E;" required>
+        <label for="address">shipping address</label>
+        <input id="address" type="text" placeholder="&#8962;&#xFE0E;" required>
+        <label for="city">city</label>
+        <input id="city" type="text" placeholder="&#128205;&#xFE0E;" required>
+</form>
+</div>
+ <div class="books">
+    <h1 class="headdd">order details</h1>
+       <div>
+        <div class="a">
+            <img src="je.jpg">
+            <div>
+                <p class="title">Novel name : Jane Eyre</p>
+            <p>Price : <span class="price">675</span> LE. </p>
+            <p>quantity : 1</p>
+            </div>
+            </div>
+            <hr>
+        <div class="a">
+            <img src="raj.jpg">
+           <div> <p class="title">Novel name : Romio and Juliet</p>
+            <p>Price : <span class="price">720</span> LE. </p>
+            <p>quantity : 1</p>
+            </div>
+            </div>
+            <hr>
+        <div class="a">
+            <img src="ch.jpg">
+           <div> <p class="title">Novel name : The adventure of Sherlock Holmes</p>
+            <p>Price : <span class="price">530</span> LE. </p>
+            <p>quantity : 1</p>
+            </div>
+            </div>
+            <input class="totall" type="button" value="calculate total price" onclick="total()">
+            <h3 id="result"></h3>
+       </div>
+
+    </section>
+    <form class="form" action="order.html">
+        
+        <h1 class="headdd">payment method</h1>
+        <div class="pay">
+            <div>
+        <input type="radio" id="cash" name="payment" checked>
+  <label for="cash">cash on delivary</label>
+</div>
+<div>
+  <input type="radio" id="card" name="payment" >
+  <label for="card">credit/debit card</label>
+  </div>
+  <input type="submit" value="place order">
+  </div>
+    </form>
+    <script src="total.js"></script>
+    </body>
+</html>

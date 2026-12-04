@@ -1,0 +1,175 @@
+@font-face {
+    font-family: 'HarryP';
+    src: url('./fonts/HARRYP__.TTF') format('truetype');
+}
+nav{
+     background-color: rgb(76, 40, 1);
+ 
+    border-top-right-radius: 10px;
+    border-top-left-radius: 10px;
+     padding: 10px;
+     display: flex;
+     justify-content: space-evenly;
+     align-items: center;
+}
+a{
+      color: antiquewhite;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 20px;
+    text-decoration: none;
+}
+.carttt{
+    border: #000000 solid 1px;
+    border-radius: 100px;
+   background-color: #2b1600;
+    padding: 10px;
+    width: 30px;
+height: 30px;
+    text-align: center;
+}
+nav input{
+        
+       color: #d2d1cf;
+    border: 1px solid rgb(38, 22, 0);
+    border-radius: 100px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    background-color: #311a00;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: large;
+    cursor: pointer;
+}
+svg{
+    cursor: pointer;
+}
+body{
+background-image:url("background.jpg");
+background-size: cover;
+background-position:center;
+background-repeat:no-repeat;
+min-height:100vh;
+}
+
+.store_name{
+text-align: center;
+width: 100%;
+color: #F1F4AE;
+font-family: 'HarryP', serif;
+font-size: 60px;
+margin-top: 12PX;
+text-shadow: 3px 3px 6px #c9ad82;
+}
+.store_name:hover{
+color:#D58936;
+}
+
+.intro{
+color: #1c0e00;
+font-family: 'HarryP', serif;
+font-size: 45px;
+text-align: left;
+margin-top: 40px;
+margin-left: 40px;
+text-shadow: 2px 2px 4px#c9ad82; 
+background-color: #c9ad826a;
+}
+.intro:hover{
+color:#F2CE99;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+  background-color: transparent ;
+    width: 100%;
+    box-sizing: border-box;
+
+    padding: 25px 20px;
+    margin-top: 1px;
+
+    border: 2px solid #c9ad82;
+    border-radius: 8px;
+}
+.navbar a {
+    text-decoration: underline;
+    color:#F1F4AE;
+    font-size: 28px;
+    font-family: 'HarryP', serif;
+
+}
+.navbar a:hover{
+    color:#D58936;
+}
+
+.books {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 40px;
+    margin-top: 30px;
+    padding-left: 435px;
+}
+
+.book {
+    text-align: center;
+    color: rgb(254, 230, 207);
+    font-size: 20px;
+}
+.bestsellers h2{
+ text-decoration: underline;
+    color:rgb(52, 25, 0) ;
+    font-size: 60px;
+    font-family: 'HarryP', serif;
+padding-left: 150px;
+text-shadow: 3px 3px 6px #c9ad82;
+}
+.bestsellers h2:hover{
+color:burlywood;
+}
+
+.book img {
+    width: 180px;
+    height: 270px;
+    object-fit: cover;
+
+}
+.book img {
+    transition: transform 0.3s ease;
+}
+
+.book:hover img {
+    transform: translateY(-10px);
+}
+
+.book-label {
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.book:hover .book-label {
+    opacity: 1;
+}
+
+.logout_button{
+    background-color: #69140E;
+    color: #fff8ee;
+    padding: 9px 20px;
+    border: 2px solid #652d3c;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.logout_button:hover {
+    background-color: #fff8ee;
+    color: #fff8ee;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+body{
+    background-image: url(bg.jpg);
+}
