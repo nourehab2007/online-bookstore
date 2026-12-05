@@ -63,9 +63,12 @@ background-color: #ffedd5;
     height: 360px;
     object-fit: cover;
 }
-
+summary{
+cursor: pointer;
+}
 .book-info p {
     font-size: 23px;
+    
 }
 .book-entry img {
     transition: transform 0.6s ease-in-out,
