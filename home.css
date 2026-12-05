@@ -79,31 +79,6 @@ background-color: #c9ad826a;
 color:#F2CE99;
 }
 
-.navbar {
-    display: flex;
-    justify-content: space-evenly;
-    align-items: center;
-
-  background-color: transparent ;
-    width: 100%;
-    box-sizing: border-box;
-
-    padding: 25px 20px;
-    margin-top: 1px;
-
-    border: 2px solid #c9ad82;
-    border-radius: 8px;
-}
-.navbar a {
-    text-decoration: underline;
-    color:#F1F4AE;
-    font-size: 28px;
-    font-family: 'HarryP', serif;
-
-}
-.navbar a:hover{
-    color:#D58936;
-}
 
 .books {
     display: flex;
@@ -162,10 +137,6 @@ color:burlywood;
     border-radius: 25px;
     text-decoration: none;
     transition: all 0.3s ease;
-}
-@font-face {
-    font-family: 'HarryP';
-    src: url('./fonts/HARRYP__.TTF') format('truetype');
 }
 .logout_button:hover {
     background-color: #fff8ee;
