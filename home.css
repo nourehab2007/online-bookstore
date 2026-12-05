@@ -163,7 +163,10 @@ color:burlywood;
     text-decoration: none;
     transition: all 0.3s ease;
 }
-
+@font-face {
+    font-family: 'HarryP';
+    src: url('./fonts/HARRYP__.TTF') format('truetype');
+}
 .logout_button:hover {
     background-color: #fff8ee;
     color: #fff8ee;
